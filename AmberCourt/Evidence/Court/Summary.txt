@@ -1,0 +1,27 @@
+LoadMap: /Engine/Maps/Entry?Name=Player
+COURT_START yard=0 replay=1
+COURT_SHOT i=1 page=0 gate=1 turn=1 used=0 ibis=27 lune=23 foe=43 light=2 cracks=0 path=0 gift=0 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=0 dmg=0 taken=0 points=0 help=0
+COURT_SHOT i=2 page=1 gate=1 turn=1 used=0 ibis=27 lune=23 foe=43 light=2 cracks=0 path=0 gift=0 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=0 dmg=0 taken=0 points=0 help=0
+COURT_SHOT i=3 page=1 gate=1 turn=1 used=0 ibis=27 lune=23 foe=43 light=2 cracks=0 path=0 gift=0 brand=0 burn=0 cool=0 a=3 b=3 note=2 stops=0 dmg=0 taken=0 points=0 help=0
+COURT_SHOT i=4 page=1 gate=1 turn=1 used=0 ibis=27 lune=23 foe=43 light=2 cracks=0 path=0 gift=0 brand=0 burn=0 cool=0 a=3 b=3 note=2 stops=0 dmg=0 taken=0 points=0 help=1
+COURT_SHOT i=5 page=1 gate=1 turn=1 used=0 ibis=27 lune=23 foe=43 light=2 cracks=0 path=0 gift=0 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=0 dmg=0 taken=0 points=0 help=0
+COURT_SHOT i=6 page=1 gate=1 turn=2 used=1 ibis=19 lune=23 foe=34 light=4 cracks=0 path=0 gift=0 brand=1 burn=0 cool=0 a=0 b=0 note=0 stops=0 dmg=9 taken=8 points=0 help=0
+COURT_SHOT i=7 page=1 gate=1 turn=2 used=1 ibis=19 lune=23 foe=34 light=4 cracks=0 path=0 gift=0 brand=1 burn=0 cool=0 a=3 b=3 note=0 stops=0 dmg=9 taken=8 points=0 help=0
+COURT_SHOT i=8 page=1 gate=1 turn=3 used=2 ibis=19 lune=23 foe=9 light=0 cracks=0 path=0 gift=0 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=1 dmg=25 taken=8 points=0 help=0
+COURT_SHOT i=9 page=2 gate=1 turn=3 used=3 ibis=19 lune=23 foe=0 light=2 cracks=0 path=0 gift=0 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=1 dmg=9 taken=8 points=0 help=0
+COURT_SHOT i=10 page=1 gate=2 turn=1 used=3 ibis=28 lune=26 foe=66 light=4 cracks=0 path=1 gift=0 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=1 dmg=0 taken=8 points=0 help=0
+COURT_SHOT i=11 page=1 gate=2 turn=3 used=5 ibis=28 lune=25 foe=39 light=2 cracks=0 path=1 gift=0 brand=1 burn=0 cool=0 a=0 b=0 note=0 stops=2 dmg=19 taken=9 points=0 help=0
+COURT_SHOT i=12 page=2 gate=2 turn=5 used=8 ibis=26 lune=25 foe=0 light=2 cracks=0 path=1 gift=0 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=3 dmg=6 taken=11 points=0 help=0
+COURT_SHOT i=13 page=1 gate=3 turn=1 used=8 ibis=33 lune=29 foe=91 light=4 cracks=0 path=1 gift=1 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=3 dmg=0 taken=11 points=0 help=0
+COURT_SHOT i=14 page=1 gate=3 turn=5 used=12 ibis=25 lune=26 foe=15 light=0 cracks=0 path=1 gift=1 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=5 dmg=33 taken=22 points=0 help=0
+COURT_SHOT i=15 page=3 gate=3 turn=6 used=14 ibis=32 lune=29 foe=0 light=1 cracks=0 path=1 gift=1 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=5 dmg=10 taken=26 points=193 help=0
+COURT_SHOT i=16 page=3 gate=3 turn=6 used=14 ibis=32 lune=29 foe=0 light=1 cracks=0 path=1 gift=1 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=5 dmg=10 taken=26 points=193 help=0
+COURT_SHOT i=17 page=1 gate=3 turn=1 used=8 ibis=33 lune=29 foe=91 light=4 cracks=0 path=2 gift=2 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=3 dmg=0 taken=14 points=0 help=0
+COURT_SHOT i=18 page=1 gate=3 turn=5 used=12 ibis=18 lune=15 foe=19 light=1 cracks=0 path=2 gift=2 brand=0 burn=0 cool=1 a=0 b=0 note=0 stops=4 dmg=19 taken=65 points=0 help=0
+COURT_SHOT i=19 page=3 gate=3 turn=8 used=16 ibis=33 lune=29 foe=0 light=5 cracks=0 path=2 gift=2 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=4 dmg=7 taken=79 points=187 help=0
+COURT_SHOT i=20 page=1 gate=1 turn=3 used=2 ibis=19 lune=15 foe=19 light=5 cracks=0 path=0 gift=0 brand=1 burn=1 cool=0 a=0 b=0 note=0 stops=0 dmg=15 taken=16 points=0 help=0
+COURT_SHOT i=21 page=4 gate=1 turn=5 used=4 ibis=0 lune=12 foe=2 light=5 cracks=2 path=0 gift=0 brand=1 burn=0 cool=0 a=0 b=0 note=0 stops=0 dmg=9 taken=39 points=0 help=0
+COURT_SHOT i=22 page=5 gate=2 turn=8 used=16 ibis=13 lune=15 foe=31 light=5 cracks=0 path=1 gift=0 brand=1 burn=0 cool=0 a=0 b=0 note=0 stops=0 dmg=5 taken=40 points=0 help=0
+COURT_SHOT i=23 page=1 gate=1 turn=2 used=1 ibis=27 lune=23 foe=41 light=1 cracks=0 path=0 gift=0 brand=0 burn=0 cool=1 a=2 b=2 note=3 stops=0 dmg=2 taken=0 points=0 help=0
+COURT_SHOT i=24 page=0 gate=1 turn=1 used=0 ibis=27 lune=23 foe=43 light=2 cracks=0 path=0 gift=0 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=0 dmg=0 taken=0 points=0 help=0
+COURT_END pictures=24

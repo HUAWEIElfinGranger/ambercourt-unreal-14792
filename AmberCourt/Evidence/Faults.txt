@@ -1,0 +1,8 @@
+control accepted
+mark FAILED mark bonus
+interrupt FAILED exact break level
+hex FAILED prior hex on interrupt
+sun FAILED turn budget
+growth FAILED level
+light FAILED exact light cost
+CONTROL PASS 1   MUTATIONS CAUGHT 6

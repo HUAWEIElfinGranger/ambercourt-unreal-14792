@@ -1,0 +1,10 @@
+LoadMap: /Engine/Maps/Entry?Name=Player
+COURT_START yard=1 replay=1
+COURT_SHOT i=1 page=0 gate=1 turn=1 used=0 ibis=27 lune=23 foe=43 light=2 cracks=0 path=0 gift=0 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=0 dmg=0 taken=0 points=0 help=0
+COURT_SHOT i=2 page=1 gate=1 turn=1 used=0 ibis=27 lune=23 foe=43 light=2 cracks=0 path=0 gift=0 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=0 dmg=0 taken=0 points=0 help=0
+COURT_SHOT i=3 page=1 gate=1 turn=1 used=0 ibis=27 lune=23 foe=43 light=2 cracks=0 path=0 gift=0 brand=0 burn=0 cool=0 a=3 b=3 note=2 stops=0 dmg=0 taken=0 points=0 help=0
+COURT_SHOT i=4 page=1 gate=1 turn=2 used=0 ibis=27 lune=23 foe=34 light=4 cracks=0 path=0 gift=0 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=0 dmg=9 taken=0 points=0 help=0
+COURT_SHOT i=5 page=1 gate=1 turn=3 used=0 ibis=27 lune=23 foe=32 light=3 cracks=0 path=0 gift=0 brand=0 burn=0 cool=1 a=0 b=0 note=0 stops=0 dmg=2 taken=0 points=0 help=0
+COURT_SHOT i=6 page=1 gate=1 turn=3 used=0 ibis=27 lune=23 foe=32 light=3 cracks=0 path=0 gift=0 brand=0 burn=0 cool=1 a=2 b=2 note=3 stops=0 dmg=2 taken=0 points=0 help=0
+COURT_SHOT i=7 page=0 gate=1 turn=1 used=0 ibis=27 lune=23 foe=43 light=2 cracks=0 path=0 gift=0 brand=0 burn=0 cool=0 a=0 b=0 note=0 stops=0 dmg=0 taken=0 points=0 help=0
+COURT_END pictures=7

@@ -1,0 +1,7 @@
+PATH 11 page=3 turns=14 hp=32/29 light=1 stops=5 score=193
+PATH 12 page=3 turns=14 hp=33/29 light=4 stops=3 score=187
+PATH 21 page=3 turns=15 hp=32/29 light=3 stops=5 score=192
+PATH 22 page=3 turns=16 hp=33/29 light=5 stops=4 score=187
+PATH 00 page=4 turns=4 hp=0/12 light=5 stops=0 score=0
+PATH 10 page=5 turns=16 hp=13/15 light=5 stops=0 score=0
+COURT PASS checks=797865 valid=61504 rejected=45632 paths=6
